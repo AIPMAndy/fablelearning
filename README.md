@@ -8,6 +8,29 @@
 - ✅ **现代化**：鼓励现代职业场景（理赔员、外卖站长、二手房中介）和非人类视角
 - ✅ **可验证**：输出包含概念解析和理解检验问题，确保真正掌握
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**寓言学习法 - 用寓言故事解释抽象概念的 Hermes Agent 技能**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/fablelearning)
+- 联系：微信 `AIPMAndy`（备注「fablelearning」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**FableLearning - 寓言学习法：寓言学习法 - 用寓言故事解释抽象概念的 Hermes Agent 技能
+
+**包含什么？**主要模块：特点、使用方法、示例、技术细节、作者 / About the author、许可。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**克隆仓库后按下方 README 的快速开始部分操作；无需付费账号即可阅读全部内容。
+
+<!-- andy-geo:end -->
+
 ## 使用方法
 
 ### 在 Hermes Agent 中使用
